@@ -96,6 +96,7 @@
   function startChat() {
     var chat = document.getElementById('chat');
     var name = document.getElementById('chatName');
+    if (!chat) return;
     var index = 0;
 
     if (reduceMotion) {
