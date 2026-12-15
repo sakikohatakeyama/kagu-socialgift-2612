@@ -42,7 +42,7 @@ h1,h2,h3{font-weight:700;line-height:1.45;color:#0a1633}
 .nw{white-space:nowrap}
 
 /* カラム */
-.page{max-width:var(--cw);margin:0 auto;background:var(--cream);min-height:100vh;overflow:hidden;box-shadow:0 0 48px #0005}
+.page{max-width:var(--cw);margin:0 auto;background:var(--cream);min-height:100vh;overflow:hidden;overflow:clip;box-shadow:0 0 48px #0005}
 .sec{padding:56px 20px;text-align:center}
 .sec+.sec{border-top:1px solid var(--line)}
 .pre{font-size:15px;font-weight:500;color:var(--red);letter-spacing:.12em}
@@ -66,7 +66,7 @@ h1,h2,h3{font-weight:700;line-height:1.45;color:#0a1633}
 
 /* キャンペーン帯 */
 .event{position:relative;margin-top:-1px;padding:8px 20px 40px;background:#cc0001;color:var(--white);text-align:center}
-.event__name{font-size:min(9.6vw,48px);font-weight:700;line-height:1.35;letter-spacing:.06em}
+.event__name{font-size:min(8.2vw,48px);font-weight:700;line-height:1.35;letter-spacing:.02em;white-space:nowrap}
 .event__pt{display:flex;align-items:center;justify-content:center;gap:.04em;margin-top:6px;white-space:nowrap;line-height:1}
 .event__lead{margin-top:14px;font-size:min(5.6vw,26px);font-weight:700;line-height:1.4}
 .wakaba{display:inline-block;width:.88em;height:1.05em;margin-right:.3em;vertical-align:-.16em}
@@ -177,6 +177,9 @@ h1,h2,h3{font-weight:700;line-height:1.45;color:#0a1633}
 /* PCの両脇(カラムの外)。ノートPCの100%表示(画面幅1100〜1280px前後)でも出るよう、
    1080px以上で小さめに出し、1360px以上で大きくする */
 .rail{display:none}
+@media (max-width:1079px){
+  .topbar{position:sticky;top:0;z-index:30}
+}
 @media (min-width:1080px){
   .rail{display:block;position:fixed;top:50%;transform:translateY(-50%);width:calc((100vw - var(--cw))/2);padding:0 14px;color:var(--white);text-align:center}
   .rail>*{max-width:260px;margin-left:auto;margin-right:auto}
