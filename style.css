@@ -75,7 +75,7 @@ h1,h2,h3{font-weight:700;line-height:1.45}
 .event__cd{display:flex;align-items:baseline;justify-content:center;gap:.12em;width:fit-content;margin:8px auto 0;padding:3px 14px;border-radius:6px;background:var(--white);color:var(--ink);font-size:15px;font-weight:700;white-space:nowrap}
 .event__cd:empty{display:none}
 .cd-label{margin-right:.5em}
-[data-cd] b{min-width:1.3em;text-align:center;font-family:"Jost",sans-serif;font-weight:600;font-size:23px;line-height:1.2;color:var(--red);font-variant-numeric:tabular-nums}
+[data-cd] b{min-width:1.3em;text-align:center;font-family:"Jost",sans-serif;font-weight:600;font-size:23px;line-height:1.2;color:#cc0000;font-variant-numeric:tabular-nums}
 .event__btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;margin-top:16px;padding:0 34px;border-radius:999px;background:var(--white);color:#cc0001;font-size:18px;font-weight:700}
 
 /* FV */
