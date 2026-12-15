@@ -175,7 +175,7 @@ h1,h2,h3{font-weight:700;line-height:1.45}
   .rail>*{max-width:260px;margin-left:auto;margin-right:auto}
   .rail--l{left:0}
   .rail--r{right:0}
-  .rail__panel{padding:20px 14px;border-radius:10px;background:#2c3747;border:1px solid #ffffff2e}
+  .rail__panel{padding:20px 14px;border-radius:10px;background:#14254a;border:1px solid #ffffff2e}
   .rail__panel>*{max-width:none}
   .rail__shop{font-weight:700;font-size:15px;letter-spacing:.1em}
   .rail__t{margin-top:4px;font-size:17px;font-weight:700;line-height:1.4}
