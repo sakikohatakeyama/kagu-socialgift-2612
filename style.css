@@ -8,7 +8,7 @@
   --ink:#2b3140;
   --sub:#5f6676;
   --line:#e2dfd4;
-  --navy:#3c495e;
+  --navy:#0a1633;
   --coral:#ea6e6e;
   --coral-l:#ffa49a;
   --teal:#007d9e;
@@ -18,7 +18,7 @@
   --green:#86ced6;
   --green-d:#007d9e;
   --white:#fff;
-  --side:#3c495e;
+  --side:#0a1633;
   --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -37,7 +37,7 @@ body{
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 ul,ol{list-style:none}
-h1,h2,h3{font-weight:700;line-height:1.45}
+h1,h2,h3{font-weight:700;line-height:1.45;color:#0a1633}
 .en{font-family:"Jost",sans-serif;font-weight:500}
 .nw{white-space:nowrap}
 
@@ -149,7 +149,7 @@ h1,h2,h3{font-weight:700;line-height:1.45}
 
 /* 締め */
 .close{background:#0a1633;color:var(--white)}
-.close h2{font-size:min(7.2vw,32px)}
+.close h2{font-size:min(7.2vw,32px);color:var(--white)}
 .close p{margin-top:10px;font-size:17px;font-weight:500}
 .close .btn{margin-top:22px;color:#0a1633}
 
