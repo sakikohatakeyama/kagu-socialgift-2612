@@ -27,9 +27,11 @@ body{
   font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
   font-size:17px;line-height:1.8;font-weight:400;color:var(--ink);letter-spacing:.03em;
   font-feature-settings:"palt";
-  background-color:#fff;
-  background-image:linear-gradient(90deg,rgba(204,0,1,.5) 50%,transparent 50%),linear-gradient(rgba(204,0,1,.5) 50%,transparent 50%);
-  background-size:32px 32px;
+  background-color:#9e0000;
+  background-image:
+    linear-gradient(90deg,transparent 22px,rgba(255,255,255,.28) 22px 23px,transparent 23px 26px,rgba(255,255,255,.28) 26px 27px,transparent 27px),
+    linear-gradient(transparent 22px,rgba(255,255,255,.28) 22px 23px,transparent 23px 26px,rgba(255,255,255,.28) 26px 27px,transparent 27px);
+  background-size:48px 48px;
 }
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
