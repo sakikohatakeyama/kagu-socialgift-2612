@@ -188,11 +188,12 @@ h1,h2,h3{font-weight:700;line-height:1.45}
   .rail__box{padding:16px 12px;border-radius:10px;background:var(--cream);color:var(--ink);box-shadow:0 4px 18px #3c495e26}
   .rail__box+.rail__box{margin-top:12px}
   .rail__lt{font-size:15px;font-weight:700;line-height:1.5}
-  .rail__pt{color:var(--red);font-size:18px;font-weight:700;line-height:1;white-space:nowrap}
+  .rail__pt{color:#cc0000;font-size:18px;font-weight:700;line-height:1;white-space:nowrap}
   .rail__pt b{font-size:42px}
   .rail__cd{display:block;margin-top:8px;font-size:14px;font-weight:500;color:var(--sub);line-height:1.5;white-space:nowrap}
   .rail__cd .cd-label{display:block;margin-right:0}
-  .rail__cd b{min-width:1.1em;font-size:15px}
+  .rail__cd b{min-width:1.1em;font-size:15px;color:#cc0000}
+  .rail .btn--coral{background:#cc0000;color:var(--white)}
   .rail__line{display:block;color:#06c755;font-size:19px}
   .rail__line .en{font-size:28px}
   .rail .btn{min-height:46px;margin-top:10px;padding:10px 12px;font-size:15px}
