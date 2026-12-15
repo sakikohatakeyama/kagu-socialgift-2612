@@ -148,10 +148,10 @@ h1,h2,h3{font-weight:700;line-height:1.45}
 .text-link{display:inline-block;margin-top:18px;font-size:16px;font-weight:500;color:var(--red-d);text-decoration:underline;text-underline-offset:3px}
 
 /* 締め */
-.close{background:var(--teal);color:var(--white)}
+.close{background:#0a1633;color:var(--white)}
 .close h2{font-size:min(7.2vw,32px)}
 .close p{margin-top:10px;font-size:17px;font-weight:500}
-.close .btn{margin-top:22px}
+.close .btn{margin-top:22px;color:#0a1633}
 
 /* 注意 */
 .notes{padding:44px 20px;background:var(--white)}
