@@ -27,7 +27,7 @@ body{
   font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
   font-size:17px;line-height:1.8;font-weight:400;color:var(--ink);letter-spacing:.03em;
   font-feature-settings:"palt";
-  background-color:#9e0000;
+  background-color:#cc0000;
   background-image:
     linear-gradient(90deg,transparent 22px,rgba(255,255,255,.28) 22px 23px,transparent 23px 26px,rgba(255,255,255,.28) 26px 27px,transparent 27px),
     linear-gradient(transparent 22px,rgba(255,255,255,.28) 22px 23px,transparent 23px 26px,rgba(255,255,255,.28) 26px 27px,transparent 27px);
